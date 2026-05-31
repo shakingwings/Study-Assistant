@@ -1,0 +1,786 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:2:1-79:12
+INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:2:1-79:12
+INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:2:1-79:12
+INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:2:1-79:12
+MERGED from [com.google.accompanist:accompanist-systemuicontroller:0.32.0] D:\AndroidStudio\GradleCache\caches\transforms-3\f78c53d41d6adb934dd5fd62e060c849\transformed\accompanist-systemuicontroller-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.glance:glance:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\4393ee98b3a46f37d15345c5625a7616\transformed\glance-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:17:1-56:12
+MERGED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] D:\AndroidStudio\GradleCache\caches\transforms-3\9fafd0c12a239efc67fec35a7c8d98a1\transformed\hilt-navigation-compose-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] D:\AndroidStudio\GradleCache\caches\transforms-3\b93f7f3ed23160876007706d9c162cb2\transformed\hilt-navigation-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\2f5d8308c6297ac9dc3167e0032f0beb\transformed\navigation-common-2.7.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\9c0f586fbba87e3b0da5100fba55bc0e\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\43d9e3340698304f2a64aed580c3e2ac\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\08870339500c1d02164d83a17f0e4cbe\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\352f5a0085c5bf0479be49a128eb4ac5\transformed\navigation-compose-2.7.6\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3:1.1.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9c8b9b449c435108c0ff066aa97d7c16\transformed\material3-1.1.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\dc4095cf08dd1c9845f4f2ee7dbac3f3\transformed\material-ripple-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\2c848860b62293eeab23f88e0bf5edd2\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\8e07024769d36747915dc0f30e61a6b7\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\5b4ac93da0b055132d7e1ece3c4b7b91\transformed\material-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\53eacea4d25f826cca6ebf36d8d58e4c\transformed\foundation-layout-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\1342158392f7951b2e60937bf9da7f82\transformed\foundation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\41e50a580894458e4d9447e46801048b\transformed\animation-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\c7867a9fdd4d571b50337ddb926e2228\transformed\animation-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\f037e0b8854d8b4b14ae61bae06eec9a\transformed\ui-tooling-data-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\9aed5339f58e0bd2b63051a833813d3e\transformed\ui-geometry-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\a889d607a971e95239593a575a53ac94\transformed\ui-util-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\75a28ffc5bab57d8b6f5279d0a146ed8\transformed\ui-text-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\5c18e38fe28d121f14e692fcc072a61b\transformed\ui-unit-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\10795b57b09ccbc3446c57ab086c8e22\transformed\ui-tooling-preview-release\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\2da38c3b7dcbe0cab13df991e3882d51\transformed\ui-graphics-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.dagger:hilt-android:2.48] D:\AndroidStudio\GradleCache\caches\transforms-3\07fb182cc2af6ac227513ce3c2ca2c92\transformed\hilt-android-2.48\AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] D:\AndroidStudio\GradleCache\caches\transforms-3\803b91994b4a66a8a39e3df51b7f1756\transformed\fragment-1.5.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\419e5436320546cc175a02a3c96ad46f\transformed\activity-1.8.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\b37d151283e311da7c0206dc8c82e2bf\transformed\activity-ktx-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\db5eab5c21b79672a5fc68eaba45efca\transformed\activity-compose-1.8.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] D:\AndroidStudio\GradleCache\caches\transforms-3\d4a054bb069bf2d3d1884cac80a551b9\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\AndroidStudio\GradleCache\caches\transforms-3\be73bbb23a179c316471a3ff7569745d\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\86f29a9f3c9ea0a72db654e7d04d0ae1\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime-ktx:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\ab83e78890def638750fc1668996c3a0\transformed\work-runtime-ktx-2.7.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\165c4a6782d2dd32816f448869262c91\transformed\lifecycle-service-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\a2035130526e8e5419f76a95d24a4d5f\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\962758f635f5f33dc18479b9b3604ade\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\df6d324fe82da18081e73d4359af93fa\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\542a743b3e8332f4d8006bfc86b779c9\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9f61ee8e0b3cd5c36c4f08347c3b73df\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\3a0e1b1c4f1863262b5058cda6a3f95a\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\3629f9e6666fc335be37bb7f5a8364be\transformed\lifecycle-runtime-compose-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9381d3359b08988b6fa96467dbdd26fa\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\43919113fe6228e9c7e07e5cf41679fd\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\bb3e3afd8cced96283bf477f936c7fb3\transformed\ui-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6ddb96af8f7a9709f3c29ac746f22373\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\05cf8dbde6fa4fdee813afe5e31f2626\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\07d524362a3bd7bd0d1ca509123bbcef\transformed\customview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d99792dee78823603df5a46f842da37b\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\c5974c661fe50feaa04b20e1c958212a\transformed\core-ktx-1.12.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.room:room-ktx:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\511af5993f44f9d31454ef5cf666d00c\transformed\room-ktx-2.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\5f239f9fd0799160f47e0d84395a5f6e\transformed\datastore-preferences-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] D:\AndroidStudio\GradleCache\caches\transforms-3\cdfecab25a712b79dbe65db0563fcf7f\transformed\core-splashscreen-1.0.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\19025bc35fecccc11e3ad192f23de035\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\a868d59f2f13d68e3cd1edd688b05865\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\0621663d31fd463ef6f1993cc95383f5\transformed\datastore-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\71e276f106fba19196c736cb5dd0b3b7\transformed\runtime-saveable-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\8bf4225b71e8c78d574ec825b320e21c\transformed\runtime-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\2c62bdac57c2aa5ea6e4b9cf62f61197\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\AndroidStudio\GradleCache\caches\transforms-3\a2e5984a5325620f32a212b400d76bd4\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\88638c26168e2fe14655a09e1e2406c3\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\0d8889492912f2a1cb5f238eb9a0e6c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\563834cfaeeba987ee88ee3910b3fe96\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\10963e162096a1fa8ce9eb4bf7cffcca\transformed\tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] D:\AndroidStudio\GradleCache\caches\transforms-3\57eda94ec6e0d859d1c518b0959b797f\transformed\dagger-lint-aar-2.48\AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:6:5-7:38
+	android:maxSdkVersion
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:7:9-35
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:6:22-77
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:8:5-9:38
+	android:maxSdkVersion
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:9:9-35
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:8:22-78
+uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:10:5-11:40
+	tools:ignore
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:11:9-37
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:10:22-79
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:14:5-77
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:14:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:17:5-77
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:5-77
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:28:5-77
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:17:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:18:5-92
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:18:22-89
+uses-permission#android.permission.WAKE_LOCK
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:19:5-68
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:25:5-68
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:19:22-65
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:22:5-81
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:27:5-81
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:22:22-78
+application
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:24:5-77:19
+INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:24:5-77:19
+MERGED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:22:5-54:19
+MERGED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:22:5-54:19
+MERGED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:23:5-28:19
+MERGED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:23:5-28:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:30:5-143:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\0d8889492912f2a1cb5f238eb9a0e6c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\0d8889492912f2a1cb5f238eb9a0e6c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\563834cfaeeba987ee88ee3910b3fe96\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\563834cfaeeba987ee88ee3910b3fe96\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:30:9-35
+	android:label
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:28:9-41
+	android:roundIcon
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:29:9-54
+	tools:targetApi
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:32:9-29
+	android:icon
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:27:9-43
+	android:allowBackup
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:26:9-35
+	android:theme
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:31:9-52
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:25:9-42
+activity#com.example.studyassistant.MainActivity
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:34:9-42:20
+	android:exported
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:36:13-36
+	android:theme
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:37:13-63
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:35:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:38:13-41:29
+action#android.intent.action.MAIN
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:39:17-69
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:39:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:40:17-77
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:40:27-74
+service#com.example.studyassistant.service.PomodoroService
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:45:9-48:40
+	android:exported
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:48:13-37
+	android:foregroundServiceType
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:47:13-58
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:46:13-52
+service#com.example.studyassistant.service.WhiteNoiseService
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:51:9-54:40
+	android:exported
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:54:13-37
+	android:foregroundServiceType
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:53:13-58
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:52:13-54
+receiver#com.example.studyassistant.service.BootReceiver
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:57:9-63:20
+	android:exported
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:59:13-37
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:58:13-49
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:60:13-62:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:61:17-79
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:61:25-76
+receiver#com.example.studyassistant.widget.StudyWidgetReceiver
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:66:9-75:20
+	android:exported
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:68:13-36
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:67:13-55
+intent-filter#action:name:android.appwidget.action.APPWIDGET_UPDATE
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:69:13-71:29
+action#android.appwidget.action.APPWIDGET_UPDATE
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:70:17-84
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:70:25-81
+meta-data#android.appwidget.provider
+ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:72:13-74:61
+	android:resource
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:74:17-58
+	android:name
+		ADDED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:73:17-58
+uses-sdk
+INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml
+INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml
+MERGED from [com.google.accompanist:accompanist-systemuicontroller:0.32.0] D:\AndroidStudio\GradleCache\caches\transforms-3\f78c53d41d6adb934dd5fd62e060c849\transformed\accompanist-systemuicontroller-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-systemuicontroller:0.32.0] D:\AndroidStudio\GradleCache\caches\transforms-3\f78c53d41d6adb934dd5fd62e060c849\transformed\accompanist-systemuicontroller-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.glance:glance:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\4393ee98b3a46f37d15345c5625a7616\transformed\glance-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\4393ee98b3a46f37d15345c5625a7616\transformed\glance-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] D:\AndroidStudio\GradleCache\caches\transforms-3\9fafd0c12a239efc67fec35a7c8d98a1\transformed\hilt-navigation-compose-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.1.0] D:\AndroidStudio\GradleCache\caches\transforms-3\9fafd0c12a239efc67fec35a7c8d98a1\transformed\hilt-navigation-compose-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] D:\AndroidStudio\GradleCache\caches\transforms-3\b93f7f3ed23160876007706d9c162cb2\transformed\hilt-navigation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.1.0] D:\AndroidStudio\GradleCache\caches\transforms-3\b93f7f3ed23160876007706d9c162cb2\transformed\hilt-navigation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\2f5d8308c6297ac9dc3167e0032f0beb\transformed\navigation-common-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\2f5d8308c6297ac9dc3167e0032f0beb\transformed\navigation-common-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\9c0f586fbba87e3b0da5100fba55bc0e\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\9c0f586fbba87e3b0da5100fba55bc0e\transformed\navigation-runtime-2.7.6\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\43d9e3340698304f2a64aed580c3e2ac\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\43d9e3340698304f2a64aed580c3e2ac\transformed\navigation-common-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\08870339500c1d02164d83a17f0e4cbe\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\08870339500c1d02164d83a17f0e4cbe\transformed\navigation-runtime-ktx-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\352f5a0085c5bf0479be49a128eb4ac5\transformed\navigation-compose-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.6] D:\AndroidStudio\GradleCache\caches\transforms-3\352f5a0085c5bf0479be49a128eb4ac5\transformed\navigation-compose-2.7.6\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3:1.1.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9c8b9b449c435108c0ff066aa97d7c16\transformed\material3-1.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3:1.1.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9c8b9b449c435108c0ff066aa97d7c16\transformed\material3-1.1.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\dc4095cf08dd1c9845f4f2ee7dbac3f3\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\dc4095cf08dd1c9845f4f2ee7dbac3f3\transformed\material-ripple-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\2c848860b62293eeab23f88e0bf5edd2\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\2c848860b62293eeab23f88e0bf5edd2\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\8e07024769d36747915dc0f30e61a6b7\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\8e07024769d36747915dc0f30e61a6b7\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\5b4ac93da0b055132d7e1ece3c4b7b91\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\5b4ac93da0b055132d7e1ece3c4b7b91\transformed\material-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\53eacea4d25f826cca6ebf36d8d58e4c\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\53eacea4d25f826cca6ebf36d8d58e4c\transformed\foundation-layout-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\1342158392f7951b2e60937bf9da7f82\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\1342158392f7951b2e60937bf9da7f82\transformed\foundation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\41e50a580894458e4d9447e46801048b\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\41e50a580894458e4d9447e46801048b\transformed\animation-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\c7867a9fdd4d571b50337ddb926e2228\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\c7867a9fdd4d571b50337ddb926e2228\transformed\animation-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\f037e0b8854d8b4b14ae61bae06eec9a\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\f037e0b8854d8b4b14ae61bae06eec9a\transformed\ui-tooling-data-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\9aed5339f58e0bd2b63051a833813d3e\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\9aed5339f58e0bd2b63051a833813d3e\transformed\ui-geometry-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\a889d607a971e95239593a575a53ac94\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\a889d607a971e95239593a575a53ac94\transformed\ui-util-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\75a28ffc5bab57d8b6f5279d0a146ed8\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\75a28ffc5bab57d8b6f5279d0a146ed8\transformed\ui-text-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\5c18e38fe28d121f14e692fcc072a61b\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\5c18e38fe28d121f14e692fcc072a61b\transformed\ui-unit-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\10795b57b09ccbc3446c57ab086c8e22\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\10795b57b09ccbc3446c57ab086c8e22\transformed\ui-tooling-preview-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\2da38c3b7dcbe0cab13df991e3882d51\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\2da38c3b7dcbe0cab13df991e3882d51\transformed\ui-graphics-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.48] D:\AndroidStudio\GradleCache\caches\transforms-3\07fb182cc2af6ac227513ce3c2ca2c92\transformed\hilt-android-2.48\AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.48] D:\AndroidStudio\GradleCache\caches\transforms-3\07fb182cc2af6ac227513ce3c2ca2c92\transformed\hilt-android-2.48\AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] D:\AndroidStudio\GradleCache\caches\transforms-3\803b91994b4a66a8a39e3df51b7f1756\transformed\fragment-1.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] D:\AndroidStudio\GradleCache\caches\transforms-3\803b91994b4a66a8a39e3df51b7f1756\transformed\fragment-1.5.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\419e5436320546cc175a02a3c96ad46f\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\419e5436320546cc175a02a3c96ad46f\transformed\activity-1.8.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\b37d151283e311da7c0206dc8c82e2bf\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\b37d151283e311da7c0206dc8c82e2bf\transformed\activity-ktx-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\db5eab5c21b79672a5fc68eaba45efca\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] D:\AndroidStudio\GradleCache\caches\transforms-3\db5eab5c21b79672a5fc68eaba45efca\transformed\activity-compose-1.8.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] D:\AndroidStudio\GradleCache\caches\transforms-3\d4a054bb069bf2d3d1884cac80a551b9\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] D:\AndroidStudio\GradleCache\caches\transforms-3\d4a054bb069bf2d3d1884cac80a551b9\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\AndroidStudio\GradleCache\caches\transforms-3\be73bbb23a179c316471a3ff7569745d\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] D:\AndroidStudio\GradleCache\caches\transforms-3\be73bbb23a179c316471a3ff7569745d\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\86f29a9f3c9ea0a72db654e7d04d0ae1\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\86f29a9f3c9ea0a72db654e7d04d0ae1\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\ab83e78890def638750fc1668996c3a0\transformed\work-runtime-ktx-2.7.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.work:work-runtime-ktx:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\ab83e78890def638750fc1668996c3a0\transformed\work-runtime-ktx-2.7.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\165c4a6782d2dd32816f448869262c91\transformed\lifecycle-service-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\165c4a6782d2dd32816f448869262c91\transformed\lifecycle-service-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\a2035130526e8e5419f76a95d24a4d5f\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\a2035130526e8e5419f76a95d24a4d5f\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\962758f635f5f33dc18479b9b3604ade\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\962758f635f5f33dc18479b9b3604ade\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\df6d324fe82da18081e73d4359af93fa\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\df6d324fe82da18081e73d4359af93fa\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\542a743b3e8332f4d8006bfc86b779c9\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\542a743b3e8332f4d8006bfc86b779c9\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9f61ee8e0b3cd5c36c4f08347c3b73df\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9f61ee8e0b3cd5c36c4f08347c3b73df\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\3a0e1b1c4f1863262b5058cda6a3f95a\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\3a0e1b1c4f1863262b5058cda6a3f95a\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\3629f9e6666fc335be37bb7f5a8364be\transformed\lifecycle-runtime-compose-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\3629f9e6666fc335be37bb7f5a8364be\transformed\lifecycle-runtime-compose-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9381d3359b08988b6fa96467dbdd26fa\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\9381d3359b08988b6fa96467dbdd26fa\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\43919113fe6228e9c7e07e5cf41679fd\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\43919113fe6228e9c7e07e5cf41679fd\transformed\lifecycle-viewmodel-compose-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\bb3e3afd8cced96283bf477f936c7fb3\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\bb3e3afd8cced96283bf477f936c7fb3\transformed\ui-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6ddb96af8f7a9709f3c29ac746f22373\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6ddb96af8f7a9709f3c29ac746f22373\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\05cf8dbde6fa4fdee813afe5e31f2626\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\05cf8dbde6fa4fdee813afe5e31f2626\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\07d524362a3bd7bd0d1ca509123bbcef\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\07d524362a3bd7bd0d1ca509123bbcef\transformed\customview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d99792dee78823603df5a46f842da37b\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d99792dee78823603df5a46f842da37b\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\c5974c661fe50feaa04b20e1c958212a\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\c5974c661fe50feaa04b20e1c958212a\transformed\core-ktx-1.12.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\511af5993f44f9d31454ef5cf666d00c\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\511af5993f44f9d31454ef5cf666d00c\transformed\room-ktx-2.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\5f239f9fd0799160f47e0d84395a5f6e\transformed\datastore-preferences-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore-preferences:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\5f239f9fd0799160f47e0d84395a5f6e\transformed\datastore-preferences-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] D:\AndroidStudio\GradleCache\caches\transforms-3\cdfecab25a712b79dbe65db0563fcf7f\transformed\core-splashscreen-1.0.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] D:\AndroidStudio\GradleCache\caches\transforms-3\cdfecab25a712b79dbe65db0563fcf7f\transformed\core-splashscreen-1.0.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\19025bc35fecccc11e3ad192f23de035\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\19025bc35fecccc11e3ad192f23de035\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\a868d59f2f13d68e3cd1edd688b05865\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\a868d59f2f13d68e3cd1edd688b05865\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\0621663d31fd463ef6f1993cc95383f5\transformed\datastore-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.datastore:datastore:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\0621663d31fd463ef6f1993cc95383f5\transformed\datastore-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\71e276f106fba19196c736cb5dd0b3b7\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\71e276f106fba19196c736cb5dd0b3b7\transformed\runtime-saveable-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\8bf4225b71e8c78d574ec825b320e21c\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\8bf4225b71e8c78d574ec825b320e21c\transformed\runtime-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\2c62bdac57c2aa5ea6e4b9cf62f61197\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\2c62bdac57c2aa5ea6e4b9cf62f61197\transformed\annotation-experimental-1.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\AndroidStudio\GradleCache\caches\transforms-3\a2e5984a5325620f32a212b400d76bd4\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] D:\AndroidStudio\GradleCache\caches\transforms-3\a2e5984a5325620f32a212b400d76bd4\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\88638c26168e2fe14655a09e1e2406c3\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\88638c26168e2fe14655a09e1e2406c3\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\0d8889492912f2a1cb5f238eb9a0e6c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\0d8889492912f2a1cb5f238eb9a0e6c8\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\563834cfaeeba987ee88ee3910b3fe96\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\563834cfaeeba987ee88ee3910b3fe96\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\10963e162096a1fa8ce9eb4bf7cffcca\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\10963e162096a1fa8ce9eb4bf7cffcca\transformed\tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] D:\AndroidStudio\GradleCache\caches\transforms-3\57eda94ec6e0d859d1c518b0959b797f\transformed\dagger-lint-aar-2.48\AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.48] D:\AndroidStudio\GradleCache\caches\transforms-3\57eda94ec6e0d859d1c518b0959b797f\transformed\dagger-lint-aar-2.48\AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml
+activity#androidx.glance.appwidget.action.ActionTrampolineActivity
+ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:23:9-27:40
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:25:13-35
+	android:excludeFromRecents
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:26:13-46
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:24:13-85
+activity#androidx.glance.appwidget.action.InvisibleActionTrampolineActivity
+ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:28:9-35:81
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:30:13-35
+	android:launchMode
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:32:13-48
+	android:noHistory
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:33:13-37
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:31:13-37
+	android:theme
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:35:13-78
+	android:taskAffinity
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:34:13-91
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:29:13-94
+receiver#androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver
+ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:37:9-40:40
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:39:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:40:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:38:13-92
+receiver#androidx.glance.appwidget.MyPackageReplacedReceiver
+ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:41:9-48:20
+	android:enabled
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:43:13-35
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:44:13-37
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:42:13-79
+intent-filter#action:name:android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:45:13-47:29
+action#android.intent.action.MY_PACKAGE_REPLACED
+ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:46:17-84
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:46:25-81
+service#androidx.glance.appwidget.GlanceRemoteViewsService
+ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:50:9-53:72
+	android:exported
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:52:13-36
+	android:permission
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:53:13-69
+	android:name
+		ADDED from [androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:51:13-78
+service#androidx.core.widget.RemoteViewsCompatService
+ADDED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:24:9-27:63
+	tools:ignore
+		ADDED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:27:13-60
+	android:permission
+		ADDED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:26:13-69
+	android:name
+		ADDED from [androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:25:13-73
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:24:13-63
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:5-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:22-76
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:31:9-39:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\563834cfaeeba987ee88ee3910b3fe96\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] D:\AndroidStudio\GradleCache\caches\transforms-3\563834cfaeeba987ee88ee3910b3fe96\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:35:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:33:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:32:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:36:13-38:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:38:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:37:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:41:9-46:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:44:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:45:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:46:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:43:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:42:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:47:9-53:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:50:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:51:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:52:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:53:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:49:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:48:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:54:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:57:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:58:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:56:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:55:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:116:13-120:29
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:25-85
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+permission#com.example.studyassistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.studyassistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92

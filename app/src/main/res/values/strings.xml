@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">研途</string>
+
+    <!-- 底部导航栏 -->
+    <string name="nav_home">首页</string>
+    <string name="nav_plan">待办事项</string>
+    <string name="nav_resource">资料管理</string>
+    <string name="nav_profile">我的</string>
+
+    <!-- 首页 -->
+    <string name="check_in">打卡</string>
+    <string name="checked_in">已打卡</string>
+    <string name="consecutive_days">连续%1$d天</string>
+    <string name="pomodoro">番茄钟</string>
+    <string name="start">开始</string>
+    <string name="pause">暂停</string>
+    <string name="stop">停止</string>
+    <string name="focus_time">专注时间</string>
+    <string name="break_time">休息时间</string>
+    <string name="today_goal">今日目标</string>
+    <string name="morning">上午</string>
+    <string name="afternoon">下午</string>
+    <string name="evening">晚上</string>
+
+    <!-- 功能按钮 -->
+    <string name="word_recite">单词背诵</string>
+    <string name="exam_point">考点速记</string>
+    <string name="general_recite">通用背诵</string>
+    <string name="focus_timer">专注计时</string>
+    <string name="mistake_book">错题记录</string>
+    <string name="writing_pad">默写本</string>
+
+    <!-- 备考模式 -->
+    <string name="exam_mode_postgraduate">考研</string>
+    <string name="exam_mode_civil_service">考公</string>
+    <string name="exam_mode_custom">自定义</string>
+    <string name="exam_countdown">考试倒计时</string>
+    <string name="days_remaining">还有%1$d天</string>
+
+    <!-- 计划打卡页 -->
+    <string name="today_task">今日任务</string>
+    <string name="add_task">添加任务</string>
+    <string name="memo">备忘录</string>
+    <string name="add_memo">添加备忘录</string>
+
+    <!-- 资料管理页 -->
+    <string name="add_category">新建分类</string>
+    <string name="add_resource">添加资料</string>
+    <string name="search_resource">搜索资料</string>
+
+    <!-- 个人中心 -->
+    <string name="check_in_days">打卡天数</string>
+    <string name="total_study_time">累计学习时长</string>
+    <string name="total_words">累计背词量</string>
+    <string name="total_pomodoros">番茄专注次数</string>
+    <string name="theme_settings">主题设置</string>
+    <string name="white_noise_settings">白噪音设置</string>
+    <string name="goal_settings">学习目标</string>
+    <string name="backup_restore">备份恢复</string>
+    <string name="settings">设置</string>
+
+    <!-- 单词背诵 -->
+    <string name="mark_known">熟记</string>
+    <string name="mark_vague">模糊</string>
+    <string name="mark_unknown">生词</string>
+    <string name="word_count">已学%1$d词</string>
+    <string name="review_count">复习%1$d词</string>
+
+    <!-- 番茄钟 -->
+    <string name="pomodoro_complete">番茄钟完成！</string>
+    <string name="pomodoro_count">完成%1$d个番茄钟</string>
+    <string name="focus_duration">专注时长</string>
+    <string name="break_duration">休息时长</string>
+    <string name="long_break_duration">长休息时长</string>
+    <string name="pomodoro_cycles">番茄钟循环</string>
+
+    <!-- 白噪音 -->
+    <string name="rain">雨声</string>
+    <string name="ocean">海浪</string>
+    <string name="cafe">咖啡厅</string>
+    <string name="library">图书馆</string>
+    <string name="campfire">篝火</string>
+    <string name="birds">鸟鸣</string>
+    <string name="wind">微风</string>
+    <string name="thunder">雷雨</string>
+
+    <!-- 成就徽章 -->
+    <string name="achievement_beginner">初学者</string>
+    <string name="achievement_beginner_desc">完成首次打卡</string>
+    <string name="achievement_streak_7">坚持达人</string>
+    <string name="achievement_streak_7_desc">连续打卡7天</string>
+    <string name="achievement_word_master">单词王者</string>
+    <string name="achievement_word_master_desc">背诵1000个单词</string>
+    <string name="achievement_pomodoro_master">专注大师</string>
+    <string name="achievement_pomodoro_master_desc">完成100个番茄钟</string>
+
+    <!-- 桌面小组件 -->
+    <string name="widget_description">显示考试倒计时、学习任务和番茄钟统计</string>
+
+    <!-- 提示信息 -->
+    <string name="success">成功</string>
+    <string name="error">错误</string>
+    <string name="confirm">确认</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="save">保存</string>
+    <string name="edit">编辑</string>
+</resources>

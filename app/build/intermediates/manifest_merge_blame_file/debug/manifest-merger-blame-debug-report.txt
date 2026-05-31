@@ -1,0 +1,502 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.studyassistant"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <!-- 存储权限 -->
+12    <uses-permission
+12-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:6:5-7:38
+13        android:name="android.permission.READ_EXTERNAL_STORAGE"
+13-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:6:22-77
+14        android:maxSdkVersion="32" />
+14-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:7:9-35
+15    <uses-permission
+15-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:8:5-9:38
+16        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+16-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:8:22-78
+17        android:maxSdkVersion="29" />
+17-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:9:9-35
+18    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+18-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:10:5-11:40
+18-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:10:22-79
+19
+20    <!-- 通知权限 -->
+21    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+21-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:14:5-77
+21-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:14:22-74
+22
+23    <!-- 前台服务权限 -->
+24    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+24-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:17:5-77
+24-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:17:22-74
+25    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+25-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:18:5-92
+25-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:18:22-89
+26    <uses-permission android:name="android.permission.WAKE_LOCK" />
+26-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:19:5-68
+26-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:19:22-65
+27
+28    <!-- 开机广播 -->
+29    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+29-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:22:5-81
+29-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:22:22-78
+30    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+30-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:5-79
+30-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:26:22-76
+31
+32    <permission
+32-->[androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+33        android:name="com.example.studyassistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+33-->[androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+34        android:protectionLevel="signature" />
+34-->[androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+35
+36    <uses-permission android:name="com.example.studyassistant.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+36-->[androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+36-->[androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+37
+38    <application
+38-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:24:5-77:19
+39        android:name="com.example.studyassistant.StudyAssistantApp"
+39-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:25:9-42
+40        android:allowBackup="true"
+40-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:26:9-35
+41        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+41-->[androidx.core:core:1.12.0] D:\AndroidStudio\GradleCache\caches\transforms-3\6fd61f577e832f73d0e618ee74d65532\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+42        android:debuggable="true"
+43        android:extractNativeLibs="false"
+44        android:icon="@mipmap/ic_launcher"
+44-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:27:9-43
+45        android:label="@string/app_name"
+45-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:28:9-41
+46        android:roundIcon="@mipmap/ic_launcher_round"
+46-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:29:9-54
+47        android:supportsRtl="true"
+47-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:30:9-35
+48        android:testOnly="true"
+49        android:theme="@style/Theme.StudyAssistant" >
+49-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:31:9-52
+50        <activity
+50-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:34:9-42:20
+51            android:name="com.example.studyassistant.MainActivity"
+51-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:35:13-41
+52            android:exported="true"
+52-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:36:13-36
+53            android:theme="@style/Theme.StudyAssistant.Splash" >
+53-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:37:13-63
+54            <intent-filter>
+54-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:38:13-41:29
+55                <action android:name="android.intent.action.MAIN" />
+55-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:39:17-69
+55-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:39:25-66
+56
+57                <category android:name="android.intent.category.LAUNCHER" />
+57-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:40:17-77
+57-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:40:27-74
+58            </intent-filter>
+59        </activity>
+60
+61        <!-- 番茄钟前台服务 -->
+62        <service
+62-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:45:9-48:40
+63            android:name="com.example.studyassistant.service.PomodoroService"
+63-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:46:13-52
+64            android:exported="false"
+64-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:48:13-37
+65            android:foregroundServiceType="mediaPlayback" />
+65-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:47:13-58
+66
+67        <!-- 白噪音服务 -->
+68        <service
+68-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:51:9-54:40
+69            android:name="com.example.studyassistant.service.WhiteNoiseService"
+69-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:52:13-54
+70            android:exported="false"
+70-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:54:13-37
+71            android:foregroundServiceType="mediaPlayback" />
+71-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:53:13-58
+72
+73        <!-- 开机广播接收器 -->
+74        <receiver
+74-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:57:9-63:20
+75            android:name="com.example.studyassistant.service.BootReceiver"
+75-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:58:13-49
+76            android:exported="false" >
+76-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:59:13-37
+77            <intent-filter>
+77-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:60:13-62:29
+78                <action android:name="android.intent.action.BOOT_COMPLETED" />
+78-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:61:17-79
+78-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:61:25-76
+79            </intent-filter>
+80        </receiver>
+81
+82        <!-- 桌面小组件 -->
+83        <receiver
+83-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:66:9-75:20
+84            android:name="com.example.studyassistant.widget.StudyWidgetReceiver"
+84-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:67:13-55
+85            android:exported="true" >
+85-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:68:13-36
+86            <intent-filter>
+86-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:69:13-71:29
+87                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+87-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:70:17-84
+87-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:70:25-81
+88            </intent-filter>
+89
+90            <meta-data
+90-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:72:13-74:61
+91                android:name="android.appwidget.provider"
+91-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:73:17-58
+92                android:resource="@xml/study_widget_info" />
+92-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:74:17-58
+93        </receiver>
+94
+95        <activity
+95-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:23:9-27:40
+96            android:name="androidx.glance.appwidget.action.ActionTrampolineActivity"
+96-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:24:13-85
+97            android:enabled="true"
+97-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:25:13-35
+98            android:excludeFromRecents="true"
+98-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:26:13-46
+99            android:exported="false" />
+99-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:27:13-37
+100        <activity
+100-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:28:9-35:81
+101            android:name="androidx.glance.appwidget.action.InvisibleActionTrampolineActivity"
+101-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:29:13-94
+102            android:enabled="true"
+102-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:30:13-35
+103            android:exported="false"
+103-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:31:13-37
+104            android:launchMode="singleInstance"
+104-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:32:13-48
+105            android:noHistory="true"
+105-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:33:13-37
+106            android:taskAffinity="androidx.glance.appwidget.ListAdapterCallbackTrampoline"
+106-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:34:13-91
+107            android:theme="@style/Widget.Glance.AppWidget.CallbackTrampoline" />
+107-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:35:13-78
+108
+109        <receiver
+109-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:37:9-40:40
+110            android:name="androidx.glance.appwidget.action.ActionCallbackBroadcastReceiver"
+110-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:38:13-92
+111            android:enabled="true"
+111-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:39:13-35
+112            android:exported="false" />
+112-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:40:13-37
+113        <receiver
+113-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:41:9-48:20
+114            android:name="androidx.glance.appwidget.MyPackageReplacedReceiver"
+114-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:42:13-79
+115            android:enabled="true"
+115-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:43:13-35
+116            android:exported="false" >
+116-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:44:13-37
+117            <intent-filter>
+117-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:45:13-47:29
+118                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+118-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:46:17-84
+118-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:46:25-81
+119            </intent-filter>
+120        </receiver>
+121
+122        <service
+122-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:50:9-53:72
+123            android:name="androidx.glance.appwidget.GlanceRemoteViewsService"
+123-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:51:13-78
+124            android:exported="true"
+124-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:52:13-36
+125            android:permission="android.permission.BIND_REMOTEVIEWS" />
+125-->[androidx.glance:glance-appwidget:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\cbc6fdf056b59c03d7f5df15a061956c\transformed\glance-appwidget-1.0.0\AndroidManifest.xml:53:13-69
+126        <service
+126-->[androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:24:9-27:63
+127            android:name="androidx.core.widget.RemoteViewsCompatService"
+127-->[androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:25:13-73
+128            android:permission="android.permission.BIND_REMOTEVIEWS" />
+128-->[androidx.core:core-remoteviews:1.0.0] D:\AndroidStudio\GradleCache\caches\transforms-3\d0880dcd401f5d22c470fd810add159d\transformed\core-remoteviews-1.0.0\AndroidManifest.xml:26:13-69
+129
+130        <activity
+130-->[androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+131            android:name="androidx.compose.ui.tooling.PreviewActivity"
+131-->[androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+132            android:exported="true" />
+132-->[androidx.compose.ui:ui-tooling-android:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\b5ce9451f43008d79ed70a2c467f9d6c\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+133        <activity
+133-->[androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:23:9-25:39
+134            android:name="androidx.activity.ComponentActivity"
+134-->[androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:24:13-63
+135            android:exported="true" />
+135-->[androidx.compose.ui:ui-test-manifest:1.5.4] D:\AndroidStudio\GradleCache\caches\transforms-3\89457d74994a0f0fa79122952a9faa53\transformed\ui-test-manifest-1.5.4\AndroidManifest.xml:25:13-36
+136
+137        <provider
+137-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:31:9-39:20
+138            android:name="androidx.startup.InitializationProvider"
+138-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:32:13-67
+139            android:authorities="com.example.studyassistant.androidx-startup"
+139-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:33:13-68
+140            android:exported="false" >
+140-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:34:13-37
+141            <meta-data
+141-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:36:13-38:52
+142                android:name="androidx.work.WorkManagerInitializer"
+142-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:37:17-68
+143                android:value="androidx.startup" />
+143-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:38:17-49
+144            <meta-data
+144-->[androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:29:13-31:52
+145                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+145-->[androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:30:17-75
+146                android:value="androidx.startup" />
+146-->[androidx.emoji2:emoji2:1.4.0] D:\AndroidStudio\GradleCache\caches\transforms-3\185aa48f64309246d0d368edb2c2d145\transformed\emoji2-1.4.0\AndroidManifest.xml:31:17-49
+147            <meta-data
+147-->[androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+148                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+148-->[androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+149                android:value="androidx.startup" />
+149-->[androidx.lifecycle:lifecycle-process:2.6.2] D:\AndroidStudio\GradleCache\caches\transforms-3\d2cbab3cac1c42bc0f4e9a510b24d5bf\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+150            <meta-data
+150-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+151                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+151-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+152                android:value="androidx.startup" />
+152-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+153        </provider>
+154
+155        <service
+155-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:41:9-46:35
+156            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+156-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:42:13-88
+157            android:directBootAware="false"
+157-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:43:13-44
+158            android:enabled="@bool/enable_system_alarm_service_default"
+158-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:44:13-72
+159            android:exported="false" />
+159-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:45:13-37
+160        <service
+160-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:47:9-53:35
+161            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+161-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:48:13-84
+162            android:directBootAware="false"
+162-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:49:13-44
+163            android:enabled="@bool/enable_system_job_service_default"
+163-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:50:13-70
+164            android:exported="true"
+164-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:51:13-36
+165            android:permission="android.permission.BIND_JOB_SERVICE" />
+165-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:52:13-69
+166        <service
+166-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:54:9-59:35
+167            android:name="androidx.work.impl.foreground.SystemForegroundService"
+167-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:55:13-81
+168            android:directBootAware="false"
+168-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:56:13-44
+169            android:enabled="@bool/enable_system_foreground_service_default"
+169-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:57:13-77
+170            android:exported="false" />
+170-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:58:13-37
+171
+172        <receiver
+172-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:61:9-66:35
+173            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+173-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:62:13-88
+174            android:directBootAware="false"
+174-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:63:13-44
+175            android:enabled="true"
+175-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:64:13-35
+176            android:exported="false" />
+176-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:65:13-37
+177        <receiver
+177-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:67:9-77:20
+178            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+178-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:68:13-106
+179            android:directBootAware="false"
+179-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:69:13-44
+180            android:enabled="false"
+180-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:70:13-36
+181            android:exported="false" >
+181-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:71:13-37
+182            <intent-filter>
+182-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:73:13-76:29
+183                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+183-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:17-87
+183-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:74:25-84
+184                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+184-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:17-90
+184-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:75:25-87
+185            </intent-filter>
+186        </receiver>
+187        <receiver
+187-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:78:9-88:20
+188            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+188-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:79:13-104
+189            android:directBootAware="false"
+189-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:80:13-44
+190            android:enabled="false"
+190-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:81:13-36
+191            android:exported="false" >
+191-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:82:13-37
+192            <intent-filter>
+192-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:84:13-87:29
+193                <action android:name="android.intent.action.BATTERY_OKAY" />
+193-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:17-77
+193-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:85:25-74
+194                <action android:name="android.intent.action.BATTERY_LOW" />
+194-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:17-76
+194-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:86:25-73
+195            </intent-filter>
+196        </receiver>
+197        <receiver
+197-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:89:9-99:20
+198            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+198-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:90:13-104
+199            android:directBootAware="false"
+199-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:91:13-44
+200            android:enabled="false"
+200-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:92:13-36
+201            android:exported="false" >
+201-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:93:13-37
+202            <intent-filter>
+202-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:95:13-98:29
+203                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+203-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:17-83
+203-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:96:25-80
+204                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+204-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:17-82
+204-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:97:25-79
+205            </intent-filter>
+206        </receiver>
+207        <receiver
+207-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:100:9-109:20
+208            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+208-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:101:13-103
+209            android:directBootAware="false"
+209-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:102:13-44
+210            android:enabled="false"
+210-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:103:13-36
+211            android:exported="false" >
+211-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:104:13-37
+212            <intent-filter>
+212-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:106:13-108:29
+213                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+213-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:17-79
+213-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:107:25-76
+214            </intent-filter>
+215        </receiver>
+216        <receiver
+216-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:110:9-121:20
+217            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+217-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:111:13-88
+218            android:directBootAware="false"
+218-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:112:13-44
+219            android:enabled="false"
+219-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:113:13-36
+220            android:exported="false" >
+220-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:114:13-37
+221            <intent-filter>
+221-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:116:13-120:29
+222                <action android:name="android.intent.action.BOOT_COMPLETED" />
+222-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:61:17-79
+222-->D:\Desktop\作业\安卓开发\大作业\StudyAssistant\app\src\main\AndroidManifest.xml:61:25-76
+223                <action android:name="android.intent.action.TIME_SET" />
+223-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:17-73
+223-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:118:25-70
+224                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+224-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:17-81
+224-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:119:25-78
+225            </intent-filter>
+226        </receiver>
+227        <receiver
+227-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:122:9-131:20
+228            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+228-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:123:13-99
+229            android:directBootAware="false"
+229-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:124:13-44
+230            android:enabled="@bool/enable_system_alarm_service_default"
+230-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:125:13-72
+231            android:exported="false" >
+231-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:126:13-37
+232            <intent-filter>
+232-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:128:13-130:29
+233                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+233-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:17-98
+233-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:129:25-95
+234            </intent-filter>
+235        </receiver>
+236        <receiver
+236-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:132:9-142:20
+237            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+237-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:133:13-78
+238            android:directBootAware="false"
+238-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:134:13-44
+239            android:enabled="true"
+239-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:135:13-35
+240            android:exported="true"
+240-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:136:13-36
+241            android:permission="android.permission.DUMP" >
+241-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:137:13-57
+242            <intent-filter>
+242-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:139:13-141:29
+243                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+243-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:17-88
+243-->[androidx.work:work-runtime:2.7.1] D:\AndroidStudio\GradleCache\caches\transforms-3\5def987496d7c18c13f9f7ae658d4225\transformed\work-runtime-2.7.1\AndroidManifest.xml:140:25-85
+244            </intent-filter>
+245        </receiver>
+246
+247        <service
+247-->[androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+248            android:name="androidx.room.MultiInstanceInvalidationService"
+248-->[androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+249            android:directBootAware="true"
+249-->[androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+250            android:exported="false" />
+250-->[androidx.room:room-runtime:2.6.1] D:\AndroidStudio\GradleCache\caches\transforms-3\b777845312282e863f91e925f84fc2a3\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+251
+252        <receiver
+252-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+253            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+253-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+254            android:directBootAware="false"
+254-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+255            android:enabled="true"
+255-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+256            android:exported="true"
+256-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+257            android:permission="android.permission.DUMP" >
+257-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+258            <intent-filter>
+258-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+259                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+259-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+259-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+260            </intent-filter>
+261            <intent-filter>
+261-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+262                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+262-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+262-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+263            </intent-filter>
+264            <intent-filter>
+264-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+265                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+265-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+265-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+266            </intent-filter>
+267            <intent-filter>
+267-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+268                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+268-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+268-->[androidx.profileinstaller:profileinstaller:1.3.0] D:\AndroidStudio\GradleCache\caches\transforms-3\e4f617c9f213a79b001530eebf65d01e\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+269            </intent-filter>
+270        </receiver>
+271    </application>
+272
+273</manifest>

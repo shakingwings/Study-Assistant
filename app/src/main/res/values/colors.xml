@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 默认紫色主题 -->
+    <color name="purple_primary">#FF6200EE</color>
+    <color name="purple_secondary">#FF03DAC6</color>
+    <color name="purple_background">#FFFFFFFF</color>
+    <color name="purple_surface">#FFF5F5F5</color>
+    <color name="purple_on_primary">#FFFFFFFF</color>
+    <color name="purple_on_secondary">#FF000000</color>
+    <color name="purple_on_background">#FF000000</color>
+    <color name="purple_on_surface">#FF000000</color>
+
+    <!-- 清新绿主题 -->
+    <color name="green_primary">#FF4CAF50</color>
+    <color name="green_secondary">#FF81C784</color>
+    <color name="green_background">#FFF1F8E9</color>
+    <color name="green_surface">#FFE8F5E9</color>
+
+    <!-- 治愈蓝主题 -->
+    <color name="blue_primary">#FF2196F3</color>
+    <color name="blue_secondary">#FF64B5F6</color>
+    <color name="blue_background">#FFE3F2FD</color>
+    <color name="blue_surface">#FFBBDEFB</color>
+
+    <!-- 活力橙主题 -->
+    <color name="orange_primary">#FFFF9800</color>
+    <color name="orange_secondary">#FFFFB74D</color>
+    <color name="orange_background">#FFFFF3E0</color>
+    <color name="orange_surface">#FFFFE0B2</color>
+
+    <!-- 樱花粉主题 -->
+    <color name="pink_primary">#FFE91E63</color>
+    <color name="pink_secondary">#FFF48FB1</color>
+    <color name="pink_background">#FFFCE4EC</color>
+    <color name="pink_surface">#FFF8BBD0</color>
+
+    <!-- 暗夜金主题（深色） -->
+    <color name="dark_gold_primary">#FFFFD700</color>
+    <color name="dark_gold_secondary">#FFFFC107</color>
+    <color name="dark_gold_background">#FF121212</color>
+    <color name="dark_gold_surface">#FF1E1E1E</color>
+
+    <!-- 莫兰迪主题 -->
+    <color name="morandi_primary">#FF8D6E63</color>
+    <color name="morandi_secondary">#FFBCAAA4</color>
+    <color name="morandi_background">#FFEFEBE9</color>
+    <color name="morandi_surface">#FFD7CCC8</color>
+
+    <!-- 极简黑白主题 -->
+    <color name="mono_primary">#FF333333</color>
+    <color name="mono_secondary">#FF666666</color>
+    <color name="mono_background">#FFFFFFFF</color>
+    <color name="mono_surface">#FFF5F5F5</color>
+
+    <!-- 通用颜色 -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="red">#FFE53935</color>
+    <color name="success">#FF4CAF50</color>
+    <color name="warning">#FFFFC107</color>
+    <color name="info">#FF2196F3</color>
+
+    <!-- 打卡按钮颜色 -->
+    <color name="check_in_normal">#FF6200EE</color>
+    <color name="check_in_done">#FF4CAF50</color>
+</resources>
